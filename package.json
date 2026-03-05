@@ -1,0 +1,23 @@
+{
+  "name": "placement_training",
+  "version": "1.0.0",
+  "description": "",
+  "main": "page32a.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mythreyareddyannadi/placement-training.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mythreyareddyannadi/placement-training/issues"
+  },
+  "homepage": "https://github.com/mythreyareddyannadi/placement-training#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
